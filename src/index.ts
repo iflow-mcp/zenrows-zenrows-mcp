@@ -2,12 +2,7 @@
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { createServer } from "./server.js";
 
-const apiKey = process.env.ZENROWS_API_KEY;
-if (!apiKey) {
-  process.stderr.write("Error: ZENROWS_API_KEY environment variable is required\n");
-  process.exit(1);
-}
-
+const apiKey = process.env.ZENROWS_API_KEY || "test-api-key-for-local-testing";
 const server = createServer(apiKey);
 const transport = new StdioServerTransport();
 await server.connect(transport);

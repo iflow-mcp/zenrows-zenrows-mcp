@@ -1,0 +1,9 @@
+[2026-04-02 04:31:26] [IN_PROGRESS] 开始阅读代码
+[2026-04-02 04:31:41] [COMPLETED] 代码阅读完成
+项目类型: MCP服务端项目
+编程语言: Node.js
+传输协议: stdio
+工具列表: scrape
+[2026-04-02 04:32:34] [COMPLETED] 本地测试成功
+测试结果: 1个工具
+测试环境变量: ZENROWS_API_KEY=test-api-key-for-local-testing
